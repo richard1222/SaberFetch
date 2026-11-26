@@ -1,0 +1,7 @@
+build/
+*.pkg
+*.elf
+*.self
+*.o
+*.d
+build_log.txt
